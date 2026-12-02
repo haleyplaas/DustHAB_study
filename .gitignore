@@ -1,0 +1,6 @@
+ .ipynb_checkpoints/
+  nobackup/
+  *.nc4
+  *.npy
+  *.png
+  *.pdf
